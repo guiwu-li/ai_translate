@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --page-bg-top: #f7fffd;
+  --page-bg-bottom: #ecf7ff;
+  --ink-strong: #163842;
+  --ink-soft: #5a7a80;
+  --line-soft: rgba(166, 217, 220, 0.66);
+  --card-bg: rgba(255, 255, 255, 0.92);
+  color: var(--ink-strong);
+  background: var(--page-bg-top);
+  font-family: Manrope, "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  color: var(--ink-strong);
+  background: linear-gradient(180deg, var(--page-bg-top), var(--page-bg-bottom));
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at -4% -8%, rgba(120, 235, 207, 0.3), transparent 30%),
+    radial-gradient(circle at 105% -12%, rgba(137, 198, 255, 0.28), transparent 32%),
+    linear-gradient(180deg, #f7fffd 0%, #ecf7ff 100%);
+}
+
+.popup-shell {
+  min-height: unset;
+  background:
+    radial-gradient(circle at -2% -8%, rgba(125, 230, 204, 0.24), transparent 32%),
+    radial-gradient(circle at 104% -9%, rgba(146, 196, 255, 0.25), transparent 34%),
+    linear-gradient(180deg, #f8fffd 0%, #edf8ff 100%);
+}
+
+.surface {
+  border: 1px solid var(--line-soft);
+  border-radius: 18px;
+  background: var(--card-bg);
+  box-shadow: 0 12px 32px rgba(57, 128, 133, 0.1);
+  backdrop-filter: blur(12px);
+}
+
+.highlight-surface {
+  border: 1px solid rgba(132, 214, 210, 0.72);
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(239, 255, 252, 0.96), rgba(248, 255, 255, 0.94));
+  box-shadow: 0 12px 30px rgba(66, 150, 142, 0.11);
+}
+
+.warning-surface {
+  border: 1px solid rgba(255, 192, 133, 0.64);
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(255, 250, 239, 0.97), rgba(255, 252, 246, 0.95));
+}
+
+.hero-strip {
+  border: 1px solid rgba(150, 223, 214, 0.74);
+  border-radius: 18px;
+  background: linear-gradient(142deg, rgba(255, 255, 255, 0.96), rgba(238, 255, 251, 0.9));
+  box-shadow: 0 14px 34px rgba(61, 146, 140, 0.12);
+}
+
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(145, 214, 211, 0.75);
+  background: rgba(255, 255, 255, 0.86);
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5f8790;
+}
+
+.pill-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(154, 211, 215, 0.75);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 4px 10px;
+  font-size: 12px;
+  line-height: 1.1;
+  color: #386b74;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  gap: 8px 14px;
+}
+
+.info-grid > dt {
+  margin: 0;
+  color: #5a7f87;
+}
+
+.info-grid > dd {
+  margin: 0;
+  color: #193d47;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}

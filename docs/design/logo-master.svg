@@ -1,0 +1,32 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="56" x2="448" y2="456" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FE7D7"/>
+      <stop offset="1" stop-color="#8DBBFF"/>
+    </linearGradient>
+    <linearGradient id="bridge" x1="152" y1="168" x2="360" y2="338" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E8F3FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="36" y="36" width="440" height="440" rx="128" fill="url(#bg)"/>
+  <rect x="46" y="46" width="420" height="420" rx="118" stroke="white" stroke-opacity="0.22" stroke-width="2"/>
+
+  <path
+    d="M130 298C167 228 223 193 256 193C289 193 345 228 382 298"
+    stroke="url(#bridge)"
+    stroke-width="40"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <rect x="138" y="282" width="36" height="88" rx="18" fill="url(#bridge)"/>
+  <rect x="338" y="282" width="36" height="88" rx="18" fill="url(#bridge)"/>
+
+  <circle cx="178" cy="206" r="18" fill="#F4FBFF"/>
+  <circle cx="334" cy="206" r="18" fill="#F4FBFF"/>
+
+  <path d="M257 118L268 146L296 157L268 168L257 196L246 168L218 157L246 146L257 118Z" fill="#FDFEFF"/>
+  <path d="M332 132L338 146L352 152L338 158L332 172L326 158L312 152L326 146L332 132Z" fill="#FDFEFF" fill-opacity="0.92"/>
+</svg>
